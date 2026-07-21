@@ -1,7 +1,7 @@
 canonical_identifier: bkk:krp/KR3ei073/jc/v1/markers/0
 seq: 0
 markers:
-  front:
+  body:
   - {type: xml-element, offset: 2, content: '', id: KR3ei073_jc_000-d2p2, name: p, role: open, attrs: {'xml:id': KR3ei073_jc_000-d2p2}}
   - {type: 'tls:seg', offset: 2, content: '', id: KR3ei073_jc_000-d2.p2s1}
   - {type: punctuation, offset: 13, content: ，, id: KR3ei073_jc_000-bkkpn1}
@@ -172,6 +172,5 @@ markers:
   - {type: xml-element, offset: 457, content: '', id: KR3ei073_jc_000-d2p10, name: p, role: open, attrs: {'xml:id': KR3ei073_jc_000-d2p10}}
   - {type: 'tls:seg', offset: 457, content: '', id: KR3ei073_jc_000-d2.p10s1}
   - {type: xml-element, offset: 463, content: '', id: KR3ei073_jc_000-d2p10_end, name: p, role: close, attrs: {'xml:id': KR3ei073_jc_000-d2p10}}
-  body: []
   back: []
-hash: sha256:e6c6e4fa9d7a1393be5aee8a0b02b30489dbb1890f926001a0caf44cbc12bc4d
+hash: sha256:cab82ecc8b6c25990df10ecfc234053b1fb194c74b5a21d5f655bef673bcc13b

@@ -1,7 +1,7 @@
 canonical_identifier: bkk:krp/KR3ei073/bkk/v1/markers/0
 seq: 0
 markers:
-  front:
+  body:
   - {type: xml-element, offset: 2, content: '', id: KR3ei073_jc_000-d2p2, name: p, role: open, attrs: {'xml:id': KR3ei073_jc_000-d2p2}}
   - {type: 'tls:seg', offset: 2, content: '', id: KR3ei073_jc_000-d2.p2s1}
   - {type: punctuation, offset: 13, content: ，, id: KR3ei073_jc_000-bkkpn1}
@@ -183,6 +183,5 @@ markers:
   - {type: 'tls:seg', offset: 457, content: '', id: KR3ei073_jc_000-d2.p10s1}
   - {type: substitution, offset: 462, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20840}}
   - {type: xml-element, offset: 463, content: '', id: KR3ei073_jc_000-d2p10_end, name: p, role: close, attrs: {'xml:id': KR3ei073_jc_000-d2p10}}
-  body: []
   back: []
-hash: sha256:b8acb2d5c5e1633e9223e5383d9f8c44c4fae46a3c5f3050568450b193c3d414
+hash: sha256:07ce7fe7d49ef730de33dc7330ee57fdb0c75bbcb87e0f55c2bae7be8af13c5d
